@@ -1824,7 +1824,7 @@
     "name": "Chipss Audio Tools",
     "pricing": "Free",
     "url": "https://music.chipss.cc/"
-    },
+  },
   {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
@@ -1832,5 +1832,13 @@
     "name": "SabMuft",
     "pricing": "Free",
     "url": "https://sabmuft.in/"
+  },
+  {
+    "name": "Senior Deduction Calculator",
+    "url": "https://www.toolsy-hub.com/tools/senior-deduction-calculator",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free US calculator for the 2025 senior deduction: $6,000 per person aged 65 or older, with the income phase-out applied in your browser.",
+    "featured": false
   }
 ]
